@@ -1,0 +1,478 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap');
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 40px 20px;
+  position: relative;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle, #ffe5ec, #ff8fab);
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto; 
+}
+
+.floating {
+  pointer-events: none;
+  position: absolute;
+  font-size: 2.5rem;
+  animation: float 15s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes float {
+  from { transform: translateY(110vh); }
+  to { transform: translateY(-120vh); }
+}
+
+  /*.envelope {
+ background: #fff;
+  padding: 40px 60px;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+} */
+ .envelope {
+  background: #fff;
+  padding: 45px 70px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+  text-align: center;
+  max-width: 700px;
+  width: 100%;
+}
+
+
+.envelope h1 {
+  font-family: 'Playfair Display', serif;
+  color: #e63946;
+  text-align: center;
+}
+
+.letter {
+  display: none;
+  background: white;
+  max-width: 900px;
+  width: 100%;
+  padding: 60px;
+  border-radius: 35px;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* .letter {
+  display: none;
+  background: white;
+  max-width: 800px;
+  padding: 50px;
+  border-radius: 30px;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+  text-align: center;
+} */
+
+.letter.show {
+  display: block;
+}
+
+.letter h2 {
+  font-family: 'Playfair Display', serif;
+  color: #ff4d6d;
+  font-size: 2.5rem;
+}
+
+.letter p {
+  line-height: 1.9;
+  color: #444;
+}
+
+.photos img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+.proposal {
+  margin-top: 50px;
+}
+
+.proposal h3 {
+  color: #ff4d6d;
+  font-family: 'Playfair Display', serif;
+}
+
+.proposal-buttons {
+  position: relative;
+  height: 80px;
+  margin-top: 20px;
+}
+
+.yes-btn {
+  padding: 14px 35px;
+  border-radius: 30px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.no-btn {
+  position: absolute;
+  left: 60%;
+  padding: 14px 35px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 40px;
+  color: #666;
+}
+
+/* @media (max-width: 600px) {
+  .letter {
+    padding: 30px;
+  }
+} */
+
+@media (max-width: 600px) {
+  .envelope {
+    padding: 30px 25px;
+  }
+
+  .letter {
+    padding: 30px 22px;
+    border-radius: 25px;
+  }
+
+  .letter h2 {
+    font-size: 2rem;
+  }
+
+  .letter p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .proposal-buttons {
+    height: 100px;
+  }
+
+  .no-btn {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+
+.music-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  padding: 12px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 999;
+  transition: transform 0.3s ease;
+}
+
+.music-btn:hover {
+  transform: scale(1.15);
+}
+.heart {
+  position: fixed;
+  font-size: 24px;
+  animation: floatUp 1.2s ease-out forwards;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-150px) scale(1.8);
+    opacity: 0;
+  }
+}
+.confetti {
+  position: fixed;
+  font-size: 22px;
+  animation: confettiFall 1.5s ease-out forwards;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+@keyframes confettiFall {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-200px) scale(1.6);
+    opacity: 0;
+  }
+}
+.love-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.love-container span {
+  position: absolute;
+  bottom: -50px;
+  font-size: 2rem;
+  animation: floatLove 10s linear infinite;
+  opacity: 0.6;
+}
+
+.love-container span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.love-container span:nth-child(2) { left: 30%; animation-delay: 2s; }
+.love-container span:nth-child(3) { left: 50%; animation-delay: 4s; }
+.love-container span:nth-child(4) { left: 70%; animation-delay: 6s; }
+.love-container span:nth-child(5) { left: 90%; animation-delay: 8s; }
+
+@keyframes floatLove {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+  15% { opacity: 0.6; }
+  100% {
+    transform: translateY(-120vh) scale(1.4);
+    opacity: 0;
+  }
+}
+
+.letter {
+  position: relative;
+  z-index: 2;
+  animation: softGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes softGlow {
+  from {
+    box-shadow: 0 0 25px rgba(255, 105, 180, 0.25);
+  }
+  to {
+    box-shadow: 0 0 55px rgba(255, 105, 180, 0.45);
+  }
+}
+
+.letter h2 {
+  animation: heartBeat 2s infinite;
+}
+
+@keyframes heartBeat {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* 🔥 Neon Glow Effect */
+
+.envelope,
+.letter {
+  position: relative;
+  z-index: 2;
+  border: 2px solid #ff4d6d;
+  box-shadow: 
+    0 0 10px #ff4d6d,
+    0 0 20px #ff4d6d,
+    0 0 40px #ff1e56,
+    0 0 80px #ff1e56;
+  animation: neonGlow 2s ease-in-out infinite alternate;
+}
+
+/* Glow Animation */
+@keyframes neonGlow {
+  from {
+    box-shadow: 
+      0 0 10px #ff4d6d,
+      0 0 20px #ff4d6d,
+      0 0 40px #ff1e56,
+      0 0 60px #ff1e56;
+  }
+  to {
+    box-shadow: 
+      0 0 20px #ff85a1,
+      0 0 40px #ff4d6d,
+      0 0 80px #ff1e56,
+      0 0 120px #ff1e56;
+  }
+}
+
+/* ✨ Golden Neon Glow for Video */
+
+#loveVideo {
+  border-radius: 25px;
+  border: 3px solid gold;
+  box-shadow:
+    0 0 10px #ffd700,
+    0 0 20px #ffd700,
+    0 0 40px #ffcc00,
+    0 0 80px #ffaa00;
+  animation: goldenGlow 2s ease-in-out infinite alternate;
+}
+
+/* Animation */
+@keyframes goldenGlow {
+  from {
+    box-shadow:
+      0 0 10px #ffd700,
+      0 0 20px #ffcc00,
+      0 0 40px #ffaa00;
+  }
+  to {
+    box-shadow:
+      0 0 20px #fff176,
+      0 0 40px #ffd700,
+      0 0 80px #ffb300,
+      0 0 120px #ff8f00;
+  }
+}
+
+/* 💛 Golden Neon Glow for Photos */
+
+.photos img {
+  border-radius: 25px;
+  border: 3px solid #ffd700;
+  box-shadow:
+    0 0 10px #ffd700,
+    0 0 20px #ffcc00,
+    0 0 40px #ffb300,
+    0 0 70px #ff8f00;
+  animation: goldenPhotoGlow 2s ease-in-out infinite alternate;
+  transition: transform 0.4s ease;
+}
+
+/* Soft pulse animation */
+@keyframes goldenPhotoGlow {
+  from {
+    box-shadow:
+      0 0 10px #ffd700,
+      0 0 20px #ffcc00,
+      0 0 40px #ffb300;
+  }
+  to {
+    box-shadow:
+      0 0 20px #fff176,
+      0 0 40px #ac8eae,
+      0 0 80px #d79798,
+      0 0 120px #d4c45a;
+  }
+}
+
+/* Small zoom effect on hover */
+.photos img:hover {
+  transform: scale(1.05);
+}
+
+/* 💖 Floating items inside card */
+
+.inside-float {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.letter {
+  position: relative;
+  z-index: 2;
+}
+
+/* Floating emoji */
+.float-item {
+  position: absolute;
+  bottom: -30px;
+  font-size: 20px;
+  animation: floatInside linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes floatInside {
+  from {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-120%) scale(1.4);
+    opacity: 0;
+  }
+}
+@keyframes burst {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: translateY(-80px) scale(2); opacity: 0; }
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.3), transparent 40%),
+              radial-gradient(circle at 80% 70%, rgba(255,255,255,0.3), transparent 40%);
+  pointer-events: none;
+  animation: sparkle 6s ease-in-out infinite alternate;
+}
+
+@keyframes sparkle {
+  from { opacity: 0.3; }
+  to { opacity: 0.8; }
+}
+.letter {
+  background: linear-gradient(
+    120deg,
+    #fff,
+    #fff8dc,
+    #fff
+  );
+  background-size: 200% 200%;
+  animation: shimmer 5s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+.love-audio {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.love-audio audio {
+  width: 80%;
+  max-width: 400px;
+  border-radius: 30px;
+  box-shadow:
+    0 0 10px rgb(159, 201, 221),
+    0 0 20px rgb(197, 107, 176),
+    0 0 40px orange;
+}

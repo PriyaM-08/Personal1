@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forever Us ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<audio id="letterMusic" autoplay loop>
+  <source src="WhatsApp Audio 2026-02-10 at 13.14.51.mpeg" type="audio/mpeg">
+</audio>
+<div class="inside-float"></div>
+<div class="stars"></div>
+
+<div class="love-container">
+  <span>💖</span>
+  <span>💗</span>
+  <span>💘</span>
+  <span>💞</span>
+  <span>💝</span>
+</div>
+
+<div class="page-wrapper">
+  <section class="letter show">
+    <div class="inside-float"></div>
+
+    <video id="loveVideo"
+       width="100%"
+       style="margin-top:20px; border-radius:20px;"
+       controls
+       autoplay
+       loop
+       playsinline
+       muted>
+  <source src="WhatsApp Video 2026-02-11 at 18.10.52.mp4" type="video/mp4">
+</video>
+
+    <h2>vaa da chheellowww 💍❤️</h2>
+
+    <p>
+      enmela evlo paasam irundha YES nu soliruka🤩🤩...kuduthu vechava naan 😭🫂  
+      From ipo irundhuu...naa tha un thollaa🤩🤩  
+      enkita irundhu thapichiralam n u nenaikadha😆😆😆😆yenahh unala mudiyadhu😎😎
+      <strong>en alagu PAALDAPPA💋💋👻🌹</strong> forever 💖
+    </p>
+
+    <p>adikadi sanda potutu , nariya sirichikitu , nariya love panikitu...happy a nama irupom nu nambika enaku iruku🫶🏻🌙🤍😌✨
+    </p>
+        <div class="photos">
+      <img src="WhatsApp Image 2026-02-06 at 11.58.43.jpeg" alt="memory">
+    </div>
+    <div class="love-audio">
+      <div class="love-audio">
+  <audio id="specialAudio" controls>
+    <source src="voice.ogg" type="audio/mpeg">
+  </audio>
+</div>
+
+</div>
+
+
+    <footer>
+      by naa tha un pondattiii🫣🫣🪽👻🎀,<br>
+      <strong>❤️</strong>
+    </footer>
+  </section>
+  </div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const bgMusic = document.getElementById("letterMusic");
+  const specialAudio = document.getElementById("specialAudio");
+
+  if (!bgMusic || !specialAudio) return;
+
+  // Background default volume
+  bgMusic.volume = 0.4;
+
+  // When special audio plays
+  specialAudio.addEventListener("play", function () {
+    bgMusic.volume = 0.05;   // Reduce background
+  });
+
+  // When special audio pauses
+  specialAudio.addEventListener("pause", function () {
+    bgMusic.volume = 0.4;    // Restore
+  });
+
+  // When special audio ends
+  specialAudio.addEventListener("ended", function () {
+    bgMusic.volume = 0.4;    // Restore
+  });
+
+});
+</script>
+
+</body>
+</html>
